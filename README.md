@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/george-bshara"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="[https://www.linkedin.com/in/george-bshara](https://www.linkedin.com/in/george-bshara-5057ab324/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Haifa,_Israel-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" />
 </p>
