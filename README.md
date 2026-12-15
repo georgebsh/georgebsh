@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="[https://www.linkedin.com/in/george-bshara](https://www.linkedin.com/in/george-bshara-5057ab324/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/george-bshara-5057ab324/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Haifa,_Israel-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" />
 </p>
@@ -44,7 +44,9 @@ I'm a Computer Science student at the **Open University of Israel** (graduating 
 
 **In progress:** a Gym REST API (Java, Spring Boot, PostgreSQL, JWT, Docker) for tracking workouts and weekly training plans.
 
+## Coursework highlights
 
+`Algorithms — 97` · `Systems Programming Lab in C — 88` · `Intro to CS (Java)` · `Software Testing`
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
